@@ -9,7 +9,7 @@ Title: [Model Name] - Comprehensive Guide and Prompt Suggestions
 
 ## Introduction
 
-[Brief introduction about the model, its purpose, and its applications]
+[Brief introduction about the model and what to use it for in KoboldAI]
 
 ## Applications
 
@@ -34,11 +34,5 @@ Title: [Model Name] - Comprehensive Guide and Prompt Suggestions
 
 [Description of the model's limitations and biases]
 
-## Resources
-
-[List of resources related to the model, such as research papers, blog posts, tutorials, and other relevant materials, if applicable]
-
-1. [Resource 1: Title](URL)
-2. [Resource 2: Title](URL)
 
 [Note: Replace all placeholders (e.g., [Model Name], [Architecture], [Developer], etc.) with the relevant information for the specific model you are documenting.]
